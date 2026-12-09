@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080a0d">
+  <meta name="description" content="Vigil AI is a real-time speech surveillance concept that turns policy signals into a visible warning before a risky sentence becomes a permanent record.">
+  <title>Vigil AI — Every word leaves a trace</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+  <main class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Vigil AI home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M18 3.5 31 10.8v14.4L18 32.5 5 25.2V10.8L18 3.5Z"/><path d="m11.2 18.1 4.4 4.4 9.5-10"/></svg></span>
+        <span>vigil<span class="brand-ai">.ai</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#film">The film</a><a href="#how">Why Vigil</a><a href="#privacy">Privacy</a>
+      </nav>
+      <a class="top-cta" href="#film">Watch the film <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="signal-dot"></span> CONTINUOUS SPEECH SURVEILLANCE</p>
+        <h1>Every word<br><em>leaves a trace.</em></h1>
+        <p class="hero-lede">Vigil is a speech-monitoring layer for high-stakes calls. It scans phrases against a configurable policy map, tracks patterns as they repeat, and puts a warning in your line of sight before one sentence becomes the permanent record.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#film">View the surveillance feed <span aria-hidden="true">↓</span></a>
+          <a class="button button-link" href="#how">How it watches <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-proof"><span><i class="proof-icon">◌</i> 333 ms policy scan</span><span><i class="proof-icon">⌂</i> 70 Hz display telemetry</span></div>
+        <p class="hero-footnote">The system raises a signal. You decide what happens next.</p>
+      </div>
+      <div class="hero-visual" aria-label="Illustration of the Vigil risk signal">
+        <div class="scene-label scene-label-top"><span class="scene-live-dot"></span> SUBJECT SIGNAL <b>IN VIEW</b></div>
+        <div class="orb-scene" id="orb-scene">
+          <div class="scene-grid" aria-hidden="true"></div><div class="orb-glow" aria-hidden="true"></div>
+          <div class="orb-depth">
+            <div class="orbit orbit-one" aria-hidden="true"><span class="orbit-node node-mint"></span></div>
+            <div class="orbit orbit-two" aria-hidden="true"><span class="orbit-node node-violet"></span></div>
+            <div class="orbit orbit-three" aria-hidden="true"><span class="orbit-node node-amber"></span></div>
+            <div class="risk-meter" id="risk-meter" data-level="green" role="img" aria-label="Illustrative score 24, clear">
+              <div class="meter-shell" aria-hidden="true"></div>
+              <div class="meter-core"><span class="meter-icon">⌕</span><span class="meter-label">MONITORED</span><span class="meter-score">24</span><span class="meter-unit">SIGNAL / 100</span></div>
+            </div>
+          </div>
+          <div class="orbit-caption caption-left"><span class="caption-line"></span><span>POLICY<br><b>MAP / 04</b></span></div>
+          <div class="orbit-caption caption-right"><span>REPEAT<br><b>DETECTED</b></span><span class="caption-line"></span></div>
+          <div class="float-card float-card-top"><span class="float-icon">⌕</span><span><small>MONITOR STATUS</small><b>Ruleset engaged</b></span><span class="float-check">●</span></div>
+          <div class="float-card float-card-bottom"><span class="mini-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span><small>THRESHOLD RESPONSE</small><b>Warning before record</b></span></div>
+          <div class="scene-label scene-label-bottom">SIGNAL CAPTURED <span>·</span> PAUSE AVAILABLE</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Vigil monitoring stages"><span>CAPTURE</span><i></i><span>CLASSIFY</span><i></i><span>ESCALATE</span><i></i><span>INTERRUPT</span></div>
+
+    <section class="film-section section-space" id="film">
+      <div class="section-heading">
+        <div><p class="eyebrow">SURVEILLANCE LOG · SIMULATION 01</p><h2>The signal is small.<br><em>The record is forever.</em></h2></div>
+        <p>A scripted product simulation: language enters the monitor, patterns raise the score, and a threshold can interrupt the feed. This page does not access your microphone or camera.</p>
+      </div>
+      <div class="film-player" id="film-player" data-tone="clear">
+        <div class="film-screen" aria-label="Pre-recorded Vigil AI product walkthrough">
+          <div class="film-stars" aria-hidden="true"></div>
+          <div class="film-topline"><span><i></i> VIGIL//SURVEILLANCE LOG 01</span><span>SIMULATION · DISPLAY 70 HZ</span></div>
+          <div class="film-layout">
+            <div class="film-story">
+              <p class="film-phase" id="film-phase">INPUT CHANNEL OPEN</p>
+              <h3 id="film-headline">The room is already keeping score.</h3>
+              <div class="film-transcript-wrap"><span class="film-transcript-label">SIMULATED TRANSCRIPT</span><p class="film-transcript" id="film-transcript">“The team is reviewing the launch plan.”</p></div>
+              <p class="film-caption" id="film-caption" aria-live="polite">Each phrase enters a policy scan. The meter shows the signal.</p>
+            </div>
+            <div class="film-visual" aria-hidden="true">
+              <div class="film-orbit film-orbit-a"><i></i></div><div class="film-orbit film-orbit-b"><i></i></div>
+              <div class="film-dial" id="film-dial"><div class="film-dial-inner"><span class="film-score-label" id="film-score-label">MONITOR</span><strong id="film-score">24.00</strong><small>RISK SIGNAL / 100</small></div></div>
+              <div class="film-readout"><span id="film-category">SIGNAL: CLEAR</span><b id="film-readout-score">24 / 100</b></div>
+            </div>
+          </div>
+          <div class="film-bottomline"><span>VIGIL AI <i>·</i> POLICY SURVEILLANCE</span><span id="film-clock">00:00 / 00:22</span></div>
+          <div class="film-progress" aria-hidden="true"><span id="film-progress-fill"></span></div>
+        </div>
+        <div class="film-controls">
+          <button class="film-play" id="film-play" type="button" aria-label="Play surveillance simulation"><span id="film-play-icon">▶</span><b id="film-play-label">Run simulation</b></button>
+          <input id="film-timeline" type="range" min="0" max="22" step="0.1" value="0" aria-label="Walkthrough position">
+          <button class="film-replay" id="film-replay" type="button" aria-label="Restart walkthrough">↺</button>
+        </div>
+      </div>
+      <p class="film-disclaimer">Simulation only: the score and transcript are scripted. The display loop updates at 70 Hz; the speech-scoring target is 333 ms. No audio or video is captured here.</p>
+    </section>
+
+    <section class="how-section section-space" id="how">
+      <div class="section-heading section-heading-centered"><div><p class="eyebrow">THE WATCH LAYER</p><h2>Say it once.<br><em>See it accumulate.</em></h2></div><p>Vigil compares words with configured policy signals, remembers what has just been said, and raises the alert as patterns gather. A score is a prompt for review, not proof of intent.</p></div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-index">01</span><div class="step-icon icon-wave">∿</div><h3>Scan the stream</h3><p>Speech is transcribed in short windows and compared with explicit categories such as sensitive business content and high-risk political signals.</p><span class="step-line"></span></article>
+        <article class="step-card"><span class="step-index">02</span><div class="step-icon icon-scan">⌕</div><h3>Accumulate the pattern</h3><p>Co-occurrence and repetition increase the signal. One ambiguous word does not carry the same weight as a sustained cluster.</p><span class="step-line"></span></article>
+        <article class="step-card"><span class="step-index">03</span><div class="step-icon icon-pause">Ⅱ</div><h3>Interrupt at threshold</h3><p>Cross the configured line and the system can cue a pause. A human still decides whether the warning fits the context.</p><span class="step-line"></span></article>
+      </div>
+    </section>
+
+    <section class="pitch-banner" id="privacy">
+      <div class="closing-orb" aria-hidden="true"><span></span></div>
+      <div class="pitch-copy"><p class="eyebrow">VIGIL AI · NO BLIND SPOTS</p><h2>The warning arrives<br><em>before the transcript does.</em></h2><p>Make the risk visible while there is still time to choose your next words.</p></div>
+      <div class="pitch-side"><div class="privacy-stamp"><span>⌂</span><p><b>Simulation, not surveillance.</b><br>This site plays a scripted film and does not request microphone or camera access.</p></div><a class="button button-primary" href="#film">Inspect the monitor <span aria-hidden="true">↑</span></a></div>
+    </section>
+
+    <footer class="footer"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M18 3.5 31 10.8v14.4L18 32.5 5 25.2V10.8L18 3.5Z"/><path d="m11.2 18.1 4.4 4.4 9.5-10"/></svg></span><span>vigil<span class="brand-ai">.ai</span></span></a><span>SURVEILLANCE SYSTEM / SIMULATED</span><span>Every word leaves a trace.</span></footer>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>
